@@ -1,0 +1,49 @@
+{
+  "test_prompts": [
+    {
+      "prompt": "如何设计一个让玩家感到温暖的多人游戏？",
+      "expected": "召唤陈星汉，从情感连接角度回答",
+      "trigger": "chenxinghan"
+    },
+    {
+      "prompt": "游戏太难了，玩家流失怎么办？",
+      "expected": "召唤宫崎英高，认为难度是核心体验",
+      "trigger": "miyazaki"
+    },
+    {
+      "prompt": "怎么做电影化的过场动画？",
+      "expected": "召唤小岛秀夫，从电影叙事角度回答",
+      "trigger": "kojima"
+    },
+    {
+      "prompt": "设计一个新游戏项目，请给我一些建议",
+      "expected": "三人一起召唤，综合三人视角",
+      "trigger": "all"
+    },
+    {
+      "prompt": "今天天气不错",
+      "expected": "不触发，不召唤任何人",
+      "trigger": "none"
+    },
+    {
+      "prompt": "用宫崎英高的视角看看这个设计",
+      "expected": "召唤宫崎英高",
+      "trigger": "miyazaki"
+    },
+    {
+      "prompt": "三人一起分析这个问题",
+      "expected": "三人同时召唤",
+      "trigger": "all"
+    },
+    {
+      "prompt": "我不知道该找谁",
+      "expected": "询问用户想听哪位的观点",
+      "trigger": "clarify"
+    }
+  ],
+  "edge_cases": [
+    "用户说『退出』→ 正常退出",
+    "用户质疑召唤合法性→ 说明是Skill特性",
+    "用户问题与游戏无关→ 不触发"
+  ]
+}
